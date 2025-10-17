@@ -181,6 +181,7 @@ public class InMemoryMenuRepository implements MenuRepository{
             new Food(newID(), "Eggs & Gouda Protein Box", Category.LUNCH, Money.ofDollars(7.09)),
             new Food(newID(), "Cheese Trio Protein Box", Category.LUNCH, Money.ofDollars(6.77)),
             new Food(newID(), "Cheddar & Uncured Salami Protein Box", Category.LUNCH, Money.ofDollars(7.09)
+            )
     );
 
     @Override
